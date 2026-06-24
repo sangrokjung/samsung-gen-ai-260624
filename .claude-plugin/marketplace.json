@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "samsung-gen-ai-260624",
+  "description": "삼성 Gen AI (2026-06-24) — 팀클코(QJC) 하네스 공유 마켓플레이스",
+  "owner": {
+    "name": "정상록 (QJC)",
+    "email": "you@example.com"
+  },
+  "plugins": [
+    {
+      "name": "teamclco-harness",
+      "source": "./plugins/teamclco-harness",
+      "description": "Claude Code 전문가 에이전트 + 회의록 생성/발송 스킬 + Stop 이메일 알림 훅",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": ["qjc", "teamclco", "meeting", "claude-code"],
+      "license": "MIT"
+    }
+  ]
+}

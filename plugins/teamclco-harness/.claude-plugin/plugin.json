@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "teamclco-harness",
+  "version": "1.0.0",
+  "description": "팀클코(QJC) 하네스 — Claude Code 전문가 에이전트 + 회의록 생성/발송 스킬 + Stop 이메일 알림 훅",
+  "author": {
+    "name": "정상록",
+    "email": "you@example.com",
+    "url": "https://qjc.app"
+  },
+  "homepage": "https://qjc.app",
+  "license": "MIT",
+  "keywords": ["qjc", "teamclco", "harness", "meeting-minutes", "claude-code"],
+  "hooks": "./hooks/hooks.json"
+}
